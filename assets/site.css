@@ -142,6 +142,21 @@ p{margin:0 0 1.05rem;}
 .pub--featured .abstract{display:block;}
 .more{font-size:.95rem;}
 
+/* De-emphasized section (Publications + Articles Under Review) — compact so the top sections lead */
+.secondary{margin-top:2.6rem;padding-top:.4rem;border-top:1px solid var(--line);opacity:.95;}
+.secondary-note{color:var(--muted);font-size:.82rem;font-style:italic;margin:.9rem 0 0;}
+.secondary h2{font-size:1.12rem;margin:1.6rem 0 .6rem;}
+.secondary .pub{padding:.5rem 0;}
+.secondary .pub .t{font-size:.9rem;font-weight:500;line-height:1.35;}
+.secondary .pub .t a{color:var(--fg);}
+.secondary .pub .meta{font-size:.8rem;margin:0 0 .3rem;}
+.secondary .pub-actions{gap:.35rem .4rem;}
+.secondary .abstract-toggle,.secondary .pub-link{font-size:.66rem;padding:.08rem .45rem;}
+.secondary .abstract{font-size:.85rem;line-height:1.55;}
+.secondary .wip li{padding:.42rem 0;}
+.secondary .wip b{font-weight:500;font-size:.9rem;}
+.secondary .wip .st{font-size:.8rem;}
+
 /* Work in progress / under review */
 .wip{list-style:none;padding:0;margin:.3rem 0 0;}
 .wip li{padding:.6rem 0;border-top:1px solid var(--line);}
